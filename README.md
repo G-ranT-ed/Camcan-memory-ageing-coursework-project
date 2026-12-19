@@ -15,7 +15,7 @@ Education has been associated with lower risk of dementia in older adults, but w
 
 | File | Contents |
 | --- | --- |
-| `analysis.R` | Complete original R analysis: data preparation, demographics, binomial GLMs, nested model comparison, odds ratios, diagnostics, chi-square test, VIF and all plots |
+| `analysis.R` | Complete R analysis: data preparation, demographics, binomial GLMs, nested model comparison, odds ratios, diagnostics, chi-square test, VIF and all plots |
 | `figures/` | Four aggregate plots |
 | `data/README.md` | Local dataset instructions and required column names; no observations |
 
